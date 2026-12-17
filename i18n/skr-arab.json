@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"action-embed_pdf": "PDF شامل کرو",
+	"pdfembed_description": "PDF فائلاں کیتے میڈیا ہینڈلر ایکسٹینشن۔",
+	"embed_pdf_no_permission": "تساں کوں PDF فائلاں شامل کرݨ دی اجازت کائنی۔",
+	"embed_pdf_blank_file": "PDF شامل کرݨ کیتے ݙتا ڳیا URL یا فائل رستہ خالی ہے۔",
+	"embed_pdf_invalid_file": "ݙتا ڳیا URL یا فائل دا رستہ موجود کائنی۔",
+	"embed_pdf_invalid_user": "اِیہ PDF شامل کرݨ دی اجازت دی جانچ کیتے ہک غلط ورتݨ آلا ݙتا ڳیا ہائی۔",
+	"right-embed_pdf": "صفحیاں وچ PDF شامل کرو"
+}
